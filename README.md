@@ -64,7 +64,7 @@ Hole event
 <img width="270" height="570" alt="CardGameHoleEvent" src="https://github.com/user-attachments/assets/babc171d-ad8b-41d5-bcea-92a61aa29b6b" />
 <img width="270" height="570" alt="CardGameHoleEventWheel" src="https://github.com/user-attachments/assets/ab64cf3a-dc67-4ad7-a805-50eb989fed39" />
 
-Menu showing which cards have been used this hole
+Menu showing which cards have been used this hole, also showing limitations on when a card is available for play
 
 <img width="270" height="570" alt="CardGameCardsUsedThisHole" src="https://github.com/user-attachments/assets/dde52425-280f-4094-a879-eb8d2966a5c9" />
 
