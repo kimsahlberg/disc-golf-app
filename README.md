@@ -19,3 +19,10 @@ If you decide to host, the app creates a unique room-code for players to join.
 
 <img width="270" height="570" alt="WheelGameJoin" src="https://github.com/user-attachments/assets/63d25ff5-7dc4-48ff-8fad-81c531848b14" />
 
+When setting up the game, the host gets multiple decisions to choose from, such as the amount of slots on the wheel and the actual input on said slots. They also get
+to choose between three preset elimination logics:
+* Classic - No elimination when a slot is being taken.
+* Shared Elimination - Whenever any player lands on a slot, said slot is removed for the remaining turns, regardless of player.
+* Per-User Pools - Each player has their own slot pool, meaning said slots only gets removed from each player when they land on a particular slot.
+
+<img width="270" height="570" alt="WheelGameSetup" src="https://github.com/user-attachments/assets/841cfba9-1cf6-4f45-861c-5a2edcfe7e73" />
