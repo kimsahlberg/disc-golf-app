@@ -1,0 +1,57 @@
+Roller,Before Shot: Force an opponent to throw a roller on the upcoming drive or approach.
+Caddie,Before All Tee: Force an opponent to carry your disc for the upcoming hole.
+Eyes Closed,Before Shot: Force an opponent to take the next putt with their eyes closed.
+Ridicule,After Shot: Heckle an opponent during a throw. If the player reacts, add a stroke to the player. Reveal and Discard this card after.
+Dealer,Before All Tee: Trade one player's disc for any other player's disc. Those discs must be used for the upcoming drive.
+Thumber,Before Shot: Force an opponent to throw a thumber (thumb in rim) on the upcoming drive or approach.
+Cuffed,Before All Tee: Choose an opponent. That player may not play any more cards until hitting a putt without hitting the chains.
+Chicken Dinner,End of Round: If you are holding this card at the end of the round, subtract 2 strokes from your final score. If you're playing for skins, add 1 skin instead.
+Next Shot,Before Shot: Choose one of your opponent's discs. That disc must be used on the opponent's next shot.
+OTP,Before All Tee: Force an opponent to play the upcoming hole with only 1 of their discs that you choose.
+Stranger,Before All Tee: Force an opponent to take the upcoming drive with their off hand.
+Switcheroo,Before All Tee: Force an opponent to drive with a putter and putt with a driver on the upcoming hole.
+Relocate Tee,Before All Tee: Use 2 of your discs to create a new tee for an opponent on the upcoming hole. The tee must be within 10 meters of the original one.
+Mini,Before All Tee: Force an opponent to throw a mini on the upcoming drive.
+Relocate Tee,Before All Tee: Use 2 of your discs to create a new tee for an opponent on the upcoming hole. The tee must be within 10 meters of the original one.
+Switcheroo,Before All Tee: Force an opponent to drive with a putter and putt with a driver on the upcoming hole.
+Straddle,Before Shot: Force an opponent to straddle putt on the upcoming putt.
+OTP,Before All Tee: Force an opponent to play the upcoming hole with only 1 of their discs that you choose.
+Shush,Before All Tee: Force an opponent to play the upcoming hole without speaking, or suffer a 1 skin/stroke penalty. Also, all other players may play a card on that opponent this hole.
+Swap Cards,Before All Tee: Trade hands with an opponent. Discard this card.
+Shush,Before All Tee: Force an opponent to play the upcoming hole without speaking, or suffer a 1 skin/stroke penalty. Also, all other players may play a card on that opponent this hole.
+Switch Two,Before All Tee: Trade one player's disc for any other player's disc. Those discs must be used for the upcoming drive.
+Bat,Before Shot: Force an opponent to take the next putt with their eyes closed. This can only be used within circle 1 (10m). If the putt misses, add a stroke.
+Show Skills,Before All Tee: Choose an opponent. That player may not play any more cards until hitting a putt without hitting the chains.
+Kobe,Before Shot: Force an opponent to jump putt on the upcoming putt. This cannot be used if within circle 1 (10m).
+Reverse Uno,After Card: If an opponent played a card that targets only you, force the opponent to carry out the card instead.
+Try Again,After Shot: Cancel any shot just taken by an opponent. A new disc must be used for the new throw. An extra stroke is counted only if it's a missed putt in circle 1 (10m).
+Swap Lie,After Shot: After all players have taken their tee shots, trade lie with an opponent of your choice.
+Two Cards,Before All Tee: Force an opponent to discard 2 cards at random (i.e, you pick without seeing the cards).
+Swap Lie,After Shot: After all players have taken their tee shots, trade lie with an opponent of your choice.
+New Hand,Before All Tee: Force an opponent to discard their hand and draw the same number of cards from the deck as you have, excluding this card.
+Chicken Race,Before All Tee: Challenge a player - The first player to birdie a hole where the other isn't gets to search the deck and put one card in their hand. Shuffle the deck after.
+Try Again,After Shot: Cancel any shot just taken by an opponent. A new disc must be used for the new throw. An extra stroke is counted only if it's a missed putt in circle 1 (10m).
+Tomahawk,Before Shot: Force an opponent to throw a tomahawk (finger in rim) on the upcoming drive or approach.
+Grenade,Before Shot: Force an opponent to throw a grenade (total spike hyzer) on the upcoming drive or approach.
+Stranger,Before All Tee: Force an opponent to take the upcoming drive with their off hand.
+Master,Before Shot: Choose one of your opponent's discs. That disc must be used on the opponent's next shot.
+Mini,Before All Tee: Force an opponent to throw a mini on the upcoming drive.
+Yoink,Before All Tee: Choose an opponent's disc. That disc can only be used by you for the remainder of the round. (If you lose it, you pay it!)
+Relocate,After Shot: Reposition an opponent's lie by 10m in any direction, provided it's not becoming OB.
+Two Cards,Before All Tee: Force an opponent to discard 2 cards at random (i.e, you pick without seeing the cards).
+Try Again,After Shot: Cancel any shot just taken by an opponent. A new disc must be used for the new throw. An extra stroke is counted only if it's a missed putt in circle 1 (10m).
+Grenade,Before Shot: Force an opponent to throw a grenade (total spike hyzer) on the upcoming drive or approach.
+Try Again,After Shot: Cancel any shot just taken by an opponent. A new disc must be used for the new throw. An extra stroke is counted only if it's a missed putt in circle 1 (10m).
+Relocate,After Shot: Reposition an opponent's lie by 10m in any direction, provided it's not becoming OB.
+Yoink,Before All Tee: Choose an opponent's disc. That disc can only be used by you for the remainder of the round. (If you lose it, you pay it!)
+Nu-uh,After Card: Cancel any card that just played. That card goes back into the deck. Shuffle the deck.
+Ridicule,After Shot: Heckle an opponent during a throw. If the player reacts, add a stroke to the player. Reveal and Discard this card after.
+Nu-uh,After Card: Cancel any card just played. That card goes back into the game deck. Shuffle the deck.
+Nu-uh,After Card: Cancel any card just played. That card goes back into the game deck. Shuffle the deck.
+Caddie,Before All Tee: Force an opponent to carry your disc for the upcoming hole.
+360,Before Shot: Force an opponent to take their next shot with a 360 run-up. This cannot be used within circle 1 (10m).
+Tomahawk,Before Shot: Force an opponent to throw a tomahawk (finger in rim) on the upcoming drive or approach.
+Forehand,Before Shot: Force an opponent to throw a sidearm (forearm) on the upcoming drive or approach.
+Forehand,Before Shot: Force an opponent to throw a sidearm (forearm) on the upcoming drive or approach.
+Good Luck,Before Shot: Force an opponent to throw the next shot with the type of your choosing.
+Good Luck,Before Shot: Force an opponent to throw the next shot with the type of your choosing.

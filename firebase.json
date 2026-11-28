@@ -1,0 +1,25 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "disc-golf-app-c2fd7",
+          "appId": "1:753077823004:android:3c1be6d79ab64592d621d9",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "disc-golf-app-c2fd7",
+          "configurations": {
+            "android": "1:753077823004:android:3c1be6d79ab64592d621d9",
+            "ios": "1:753077823004:ios:025eb59ad1a3592cd621d9"
+          }
+        }
+      }
+    }
+  }
+}
