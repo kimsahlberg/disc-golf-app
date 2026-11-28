@@ -46,23 +46,30 @@ You also get the option to manage the cards in the pool before a game starts, in
 <img width="270" height="570" alt="CardGameManageCardsMove" src="https://github.com/user-attachments/assets/d803ca3f-6162-4b14-aac7-a50540181031" />
 <img width="270" height="570" alt="CardGameManageCardsRemove" src="https://github.com/user-attachments/assets/af1c10dd-8bae-4457-9840-05a1ad2d6b57" />
 
+
 Introduction to the game
+
 <img width="270" height="570" alt="CardGameStartExplain" src="https://github.com/user-attachments/assets/d449a7d9-2404-4c14-8de8-26a352ea3de4" />
 
 Using a card on another player
+
 <img width="270" height="570" alt="CardGameUseCard" src="https://github.com/user-attachments/assets/cf0ecc31-26c4-445e-84fe-03bb2bdd5f86" />
 
 Challenges
+
 <img width="270" height="570" alt="CardGameChallenges" src="https://github.com/user-attachments/assets/b6fad7ec-b667-4023-aeaf-89744dfa0062" />
 
 Hole event
+
 <img width="270" height="570" alt="CardGameHoleEvent" src="https://github.com/user-attachments/assets/babc171d-ad8b-41d5-bcea-92a61aa29b6b" />
 <img width="270" height="570" alt="CardGameHoleEventWheel" src="https://github.com/user-attachments/assets/ab64cf3a-dc67-4ad7-a805-50eb989fed39" />
 
 Menu showing which cards have been used this hole
+
 <img width="270" height="570" alt="CardGameCardsUsedThisHole" src="https://github.com/user-attachments/assets/dde52425-280f-4094-a879-eb8d2966a5c9" />
 
 Hole done
+
 <img width="270" height="570" alt="CardGameHoleDone" src="https://github.com/user-attachments/assets/a760e017-4bf0-4599-a4d1-ee838737df95" />
 
 
