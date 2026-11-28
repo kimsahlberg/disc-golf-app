@@ -42,7 +42,6 @@ The setup for this game remains similar to the spinning wheel - you can either p
 
 You also get the option to manage the cards in the pool before a game starts, including changing their rarity (how big of a chance for them to appear to a player) as well as deleting cards.
 
-<img width="270" height="570" alt="CardGameManageCards" src="https://github.com/user-attachments/assets/7984190a-c326-4dc3-9b3c-176907f79805" />
 <img width="270" height="570" alt="CardGameManageCardsUpgrade" src="https://github.com/user-attachments/assets/29045ceb-9eb0-4372-bcee-04c7207c7b81" />
 <img width="270" height="570" alt="CardGameManageCardsMove" src="https://github.com/user-attachments/assets/d803ca3f-6162-4b14-aac7-a50540181031" />
 <img width="270" height="570" alt="CardGameManageCardsRemove" src="https://github.com/user-attachments/assets/af1c10dd-8bae-4457-9840-05a1ad2d6b57" />
